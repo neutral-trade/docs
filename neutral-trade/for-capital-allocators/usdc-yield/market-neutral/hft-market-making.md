@@ -1,19 +1,23 @@
 ---
 description: >-
-  HFT Market Making is a high-frequency market-making strategy on Binance ETH
-  and BTC perpetual futures, curated by AdverseGuard Alpha. USDC deposits on
-  Solana with weekly redemptions.
+  HFT Market Making is a high-frequency market-making strategy on Binance ETH,
+  BTC, DOGE and PEPE perpetual futures, curated by AdverseGuard Alpha. USDC
+  deposits on Solana with weekly redemptions.
 ---
 
 # HFT Market Making
 
 ## Overview
 
-HFT Market Making is a high-frequency market-making strategy on two USDⓈ-M perpetual futures on Binance: ETHUSDT and BTCUSDT. It reads the order book in real time and updates its buy and sell quotes many times a second, instead of holding a view for minutes or hours.
+HFT Market Making is a high-frequency market-making strategy on four USDⓈ-M perpetual futures on Binance: ETH, BTC, DOGE and PEPE. It reads the order book in real time and updates its buy and sell quotes many times a second, instead of holding a view for minutes or hours.
 
 Order-flow signals (who is buying, who is selling, and how the queue changes) let it quote closer to the live price, and step aside when the market is about to move against it. Speed is the edge: it can provide liquidity when slower participants cannot, capture small spreads many times over, and keep inventory small so that a single price swing does not become a large position.
 
 {% hint style="success" %}
+**December 2026: DOGE and PEPE added.** The strategy now also makes markets in DOGE and PEPE perpetual futures, next to ETH and BTC. Four order books give the strategy more room to put capital to work at the same quoting style, which raises its capacity.
+{% endhint %}
+
+{% hint style="info" %}
 **November 2026: BTCUSDT added, vault cap raised to $1M.** The strategy now also makes markets in BTCUSDT perpetual futures, next to ETHUSDT. BTCUSDT is the most liquid perpetual contract on Binance, so a second order book gives the strategy room to put more capital to work at the same quoting style. That extra capacity is why the vault cap went from $500K to $1M.
 {% endhint %}
 
@@ -25,7 +29,7 @@ Order-flow signals (who is buying, who is selling, and how the queue changes) le
 | ------------------- | ------------------------------------------------------- |
 | **Category**        | Market Neutral                                          |
 | **Curator**         | AdverseGuard Alpha                                      |
-| **Instruments**     | ETH and BTC USDⓈ-M perpetual futures (ETHUSDT, BTCUSDT) |
+| **Instruments**     | ETH, BTC, DOGE and PEPE USDⓈ-M perpetual futures        |
 | **Venue**           | Binance, market maker program tier MM1                  |
 | **Vault cap**       | $1M (raised from $500K in November 2026)                |
 | **Deposit asset**   | USDC on Solana                                          |
@@ -38,7 +42,7 @@ The vault's Details view in the app shows the current terms, including the minim
 
 ## How It Works
 
-**Order-book signals.** The system watches the Binance ETHUSDT and BTCUSDT order books tick by tick. Short-horizon signals from order flow and queue changes estimate where the price is about to go in the next moments.
+**Order-book signals.** The system watches its four Binance order books (ETH, BTC, DOGE and PEPE) tick by tick. Short-horizon signals from order flow and queue changes estimate where the price is about to go in the next moments.
 
 **Quoting.** The strategy places bids and asks around that short-term fair price, not around the current mid-price. It re-prices its quotes many times a second as the book changes.
 
@@ -46,7 +50,7 @@ The vault's Details view in the app shows the current terms, including the minim
 
 **Inventory control.** Positions are kept small and turned over quickly, so the strategy earns from many small trades instead of from holding a market view.
 
-**Two sub-strategies.** ETHUSDT and BTCUSDT each run as their own sub-strategy with the same signals, quoting logic and risk limits. BTCUSDT was added in November 2026 to increase capacity.
+**Four order books.** The strategy quotes ETH, BTC, DOGE and PEPE, each in its own order book. BTC was added in November 2026, and DOGE and PEPE in December 2026, to increase capacity.
 
 #### Venues
 
@@ -60,7 +64,7 @@ The vault's Details view in the app shows the current terms, including the minim
 
 ## Track Record
 
-The figures below are firm-reported for the strategy's first 87 days of trading, 1 August to 26 October 2026, gross of fees. They come from AdverseGuard Alpha's own daily record. They are not vault results. They cover the ETHUSDT sub-strategy only, because BTCUSDT was added in November 2026. The vault opened on Neutral Trade on 23 October 2026; its own results are on the vault page.
+The figures below are firm-reported for the strategy's first 87 days of trading, 1 August to 26 October 2026, gross of fees. They come from AdverseGuard Alpha's own daily record. They are not vault results. They cover the ETHUSDT sub-strategy only, because BTC was added in November 2026 and DOGE and PEPE in December 2026. The vault opened on Neutral Trade on 23 October 2026; its own results are on the vault page.
 
 | Metric                | Strategy |
 | --------------------- | -------- |
@@ -105,10 +109,10 @@ Full details: Security.
 
 ## Risk Factors
 
-* **Inventory risk.** The strategy aims to stay close to flat, but it holds short-lived ETH and BTC positions between fills. A sharp, fast ETH or BTC move can cause a loss before the position is closed.
+* **Inventory risk.** The strategy aims to stay close to flat, but it holds short-lived ETH, BTC, DOGE and PEPE positions between fills. A sharp, fast move in any of them can cause a loss before the position is closed.
 * **Speed and infrastructure risk.** The edge depends on low latency and system uptime. Outages, exchange incidents, or faster competitors can reduce or reverse returns.
 * **Fee-tier dependency.** Returns include maker rebates from the Binance MM1 tier. A change to the tier or to Binance's fee schedule changes the return.
-* **Single venue, correlated instruments.** All trading is on one venue (Binance), in two contracts (ETHUSDT and BTCUSDT). ETH and BTC usually move together, so the second contract adds capacity but does not remove exposure to a broad crypto move.
+* **Single venue, correlated instruments.** All trading is on one venue (Binance), in four contracts (ETH, BTC, DOGE and PEPE). They usually move together, and DOGE and PEPE swing more than ETH and BTC, so the added contracts add capacity but do not remove exposure to a broad crypto move.
 * **No guarantee of returns.** Past drawdown levels do not limit future losses.
 
 The [Risk Overview](../../risk-overview/) covers these risks in more detail.
