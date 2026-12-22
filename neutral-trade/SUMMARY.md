@@ -19,6 +19,7 @@
   * [Market Neutral](for-capital-allocators/neutral-marketplace/market-neutral/README.md)
     * [Meridian Liquidity Provider](for-capital-allocators/neutral-marketplace/market-neutral/meridian-liquidity-provider.md)
     * [Hachiko](for-capital-allocators/neutral-marketplace/market-neutral/hachiko.md)
+    * [Atoma RWA](for-capital-allocators/neutral-marketplace/market-neutral/atoma-rwa.md)
   * [Directional](for-capital-allocators/neutral-marketplace/directional/README.md)
     * [Long Only Systematic Growth](for-capital-allocators/neutral-marketplace/directional/long-only-systematic-growth.md)
 * [Neutral Autopilot](for-capital-allocators/neutral-autopilot.md)
