@@ -45,6 +45,7 @@ Basic due diligence means that we met the team, we understand the strategy, and 
 | Strategy                                                                     | Category       | Curator    |
 | ---------------------------------------------------------------------------- | -------------- | ---------- |
 | [Meridian Liquidity Provider](market-neutral/meridian-liquidity-provider.md) | Market Neutral | Kappa Labs |
+| [Atoma RWA](market-neutral/atoma-rwa.md) | Market Neutral | Atoma |
 
 Each strategy page shows its own fees, minimum deposit, and redemption schedule.
 

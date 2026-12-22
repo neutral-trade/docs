@@ -21,6 +21,7 @@ The strategies in this category are listed on [Neutral Marketplace](../). They p
 | Strategy                                                      | Curator    | Main return source                                                       | Venues           | Redemptions                 |
 | ------------------------------------------------------------- | ---------- | ------------------------------------------------------------------------ | ---------------- | --------------------------- |
 | [Meridian Liquidity Provider](meridian-liquidity-provider.md) | Kappa Labs | Spread capture from market making between Meridian perpetuals and Bitget | Meridian, Bitget | Own terms, shown in the app |
+| [Atoma RWA](atoma-rwa.md) | Atoma | Funding and price differences between venues on RWA perpetuals (stocks, indices, commodities) | Lighter, Lighter on Robinhood Chain, trade[XYZ] | Weekly settlement (Friday) |
 
 Meridian Liquidity Provider accepts USDe on Robinhood Chain and runs on a different vault contract from the Solana strategy vaults. Its collateral for the exchange leg is held with Copper ClearLoop.
 
